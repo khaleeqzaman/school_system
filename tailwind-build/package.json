@@ -1,0 +1,13 @@
+{
+  "name": "school-system-tailwind",
+  "version": "1.0.0",
+  "description": "Tailwind CSS build for School Management System",
+  "scripts": {
+    "build": "tailwindcss -c tailwind.config.js -i input.css -o ../public/css/tailwind.min.css --minify",
+    "build:dev": "tailwindcss -c tailwind.config.js -i input.css -o ../public/css/tailwind.css",
+    "watch": "tailwindcss -c tailwind.config.js -i input.css -o ../public/css/tailwind.min.css --minify --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}
